@@ -8,7 +8,7 @@ export default function Layout({ children }: Props) {
   return (
     <>
       <header>Header</header>
-      <main>{children}</main>
+      <main className="block">{children}</main>
       <footer>Footer</footer>
     </>
   );
